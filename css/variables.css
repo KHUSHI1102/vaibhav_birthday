@@ -1,0 +1,86 @@
+:root{
+
+    /* Colors */
+
+    --bg:#050816;
+
+    --surface:#0F172A;
+
+    --surface-light:#18253f;
+
+    --primary:#F6C667;
+
+    --secondary:#FF6B81;
+
+    --accent:#8B7FFF;
+
+    --text:#F8FAFC;
+
+    --text-light:#CBD5E1;
+
+    --gray:#64748B;
+
+    --border:rgba(255,255,255,.08);
+
+
+
+    /* Gradients */
+
+    --gradient-main:
+        linear-gradient(
+        135deg,
+        #050816,
+        #101C38,
+        #1B2855
+        );
+
+    --gradient-gold:
+        linear-gradient(
+        90deg,
+        #F6C667,
+        #FFE29A
+        );
+
+
+
+    /* Shadows */
+
+    --shadow-sm:
+        0 4px 20px rgba(0,0,0,.15);
+
+    --shadow-lg:
+        0 20px 60px rgba(0,0,0,.35);
+
+    --glow:
+        0 0 30px rgba(246,198,103,.25);
+
+
+
+
+    /* Radius */
+
+    --radius-sm:12px;
+
+    --radius-md:20px;
+
+    --radius-lg:32px;
+
+    --radius-xl:48px;
+
+    /* Transition */
+
+    --transition:.35s ease;
+
+    /* Fonts */
+
+    --heading:'Cormorant Garamond',serif;
+
+    --body:'Poppins',sans-serif;
+
+    --script:'Great Vibes',cursive;
+
+    /* Width */
+
+    --container:1300px;
+
+}

@@ -1,0 +1,379 @@
+.gift-section{
+
+    padding:160px 0;
+    background:#050816;
+
+}
+
+.gift-container{
+
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+    position:relative;
+    margin-top:50px;
+
+}
+
+.bubu-gift{
+
+     width:220px;
+    max-width:70vw;
+    cursor:pointer;
+    transition:.4s;
+    animation:float 3s ease-in-out infinite;
+    z-index:5;
+    align-self:center;
+
+}
+
+.bubu-gift:hover{
+
+    transform:scale(1.08);
+
+}
+
+.gift-text{
+
+    margin-top:25px;
+    font-size:22px;
+    color:#fff;
+
+}
+
+.gift-message{
+
+    display:none;
+
+    width:min(90%,600px);
+
+    margin:60px auto;
+
+    padding:40px;
+
+    border-radius:25px;
+
+    background:rgba(255,255,255,.06);
+
+    backdrop-filter:blur(20px);
+
+    text-align:center;
+
+}
+
+.birthday-image{
+
+      width:160px;
+
+    margin-bottom:20px;
+
+}
+
+#continueFinal{
+
+    margin-top:40px;
+
+    padding:18px 40px;
+
+    border:none;
+
+    border-radius:999px;
+
+    cursor:pointer;
+
+    background:#F6C667;
+
+    color:#111;
+
+    font-size:18px;
+
+    font-weight:700;
+
+    transition:.3s;
+
+}
+
+#continueFinal:hover{
+
+    transform:translateY(-5px);
+
+}
+
+@keyframes fadeUp{
+
+    from{
+
+        opacity:0;
+        transform:translateY(50px);
+
+    }
+
+    to{
+
+        opacity:1;
+        transform:none;
+
+    }
+
+}
+
+@keyframes float{
+
+    0%,100%{
+
+        transform:translateY(0);
+
+    }
+
+    50%{
+
+        transform:translateY(-12px);
+
+    }
+
+}
+
+@keyframes jump{
+
+    0%{
+
+        transform:translateY(0);
+
+    }
+
+    40%{
+
+        transform:translateY(-40px);
+
+    }
+
+    100%{
+
+        transform:translateY(0);
+
+    }
+
+}
+
+.bubu-jump{
+
+    animation:jump .7s;
+
+    filter:drop-shadow(0 0 25px rgba(255,170,200,.8));
+
+}
+
+/* Floating Hearts */
+
+.heart{
+
+    position:fixed;
+
+    font-size:22px;
+
+    pointer-events:none;
+
+    z-index:99999;
+
+    animation:heartFly 2.2s ease-out forwards;
+
+}
+
+@keyframes heartFly{
+
+    0%{
+
+        opacity:0;
+
+        transform:translateY(0) scale(.5);
+
+    }
+
+    20%{
+
+        opacity:1;
+
+    }
+
+    100%{
+
+        opacity:0;
+
+        transform:
+            translateY(-220px)
+            translateX(var(--moveX))
+            rotate(360deg)
+            scale(1.8);
+
+    }
+
+}
+
+#heartContainer{
+
+    position:absolute;
+
+    inset:0;
+
+    overflow:visible;
+
+    pointer-events:none;
+
+}
+
+.final-section{
+
+    min-height:100vh;
+
+    background:linear-gradient(
+        to bottom,
+        #030712,
+        #08111f
+    );
+
+    position:relative;
+
+    overflow:hidden;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-align:center;
+
+    padding:100px 20px;
+
+}
+
+.stars{
+
+    position:absolute;
+
+    inset:0;
+
+    background-image:
+
+        radial-gradient(#fff 1px,transparent 1px);
+
+    background-size:60px 60px;
+
+    opacity:.2;
+
+    animation:twinkle 4s infinite;
+
+}
+
+@keyframes twinkle{
+
+50%{
+
+opacity:.5;
+
+}
+
+}
+
+#typewriter{
+
+    font-size:4rem;
+
+    color:#F6C667;
+
+    margin-bottom:20px;
+
+}
+
+.final-names{
+
+    font-family:'Great Vibes',cursive;
+
+    font-size:3rem;
+
+    margin-bottom:30px;
+
+}
+
+.final-text{
+
+    max-width:700px;
+
+    margin:auto;
+
+    line-height:2;
+
+    font-size:1.15rem;
+
+    color:#ddd;
+
+}
+
+#restartBtn{
+
+    margin-top:60px;
+
+    padding:18px 45px;
+
+    border:none;
+
+    border-radius:999px;
+
+    background:#F6C667;
+
+    color:#111;
+
+    font-weight:700;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+#restartBtn:hover{
+
+    transform:translateY(-5px);
+
+}
+
+.final-heart{
+
+    position:absolute;
+
+    font-size:24px;
+
+    animation:floatHeart 8s linear infinite;
+
+    opacity:.4;
+
+}
+
+@keyframes floatHeart{
+
+from{
+
+transform:translateY(100vh);
+
+}
+
+to{
+
+transform:translateY(-120px);
+
+}
+
+}
+
+.footer-love{
+
+    padding:60px 20px;
+
+    text-align:center;
+
+    color:#888;
+
+    background:#030712;
+
+}

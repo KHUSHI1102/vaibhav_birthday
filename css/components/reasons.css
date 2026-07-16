@@ -1,0 +1,121 @@
+.reasons{
+
+background:#050816;
+
+padding:150px 0;
+
+}
+
+.reasons-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(90px,1fr));
+
+    gap:20px;
+
+    margin-top:70px;
+
+}
+
+.reason-card{
+
+    aspect-ratio:1;
+
+    border-radius:22px;
+
+    background:rgba(255,255,255,.05);
+
+    backdrop-filter:blur(20px);
+
+    border:1px solid rgba(255,255,255,.08);
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-size:2rem;
+
+    cursor:pointer;
+
+    transition:.35s;
+
+}
+
+.reason-card:hover{
+
+    transform:translateY(-8px) scale(1.08);
+
+    box-shadow:0 15px 35px rgba(246,198,103,.25);
+
+}
+
+.reason-popup{
+
+position:fixed;
+
+inset:0;
+
+background:rgba(0,0,0,.75);
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+opacity:0;
+
+pointer-events:none;
+
+z-index:999;
+
+visibility:hidden;
+
+}
+
+.reason-popup.show{
+
+opacity:1;
+
+pointer-events:auto;
+
+visibility:visible;
+
+}
+
+.popup-card{
+
+width:min(90vw, 500px);
+
+padding:50px;
+
+background:#101827;
+
+border-radius:30px;
+
+text-align:center;
+
+position:relative;
+
+box-shadow:0 20px 60px rgba(0,0,0,.35);
+
+color:#fff;
+
+}
+
+.close-popup{
+
+position:absolute;
+
+right:20px;
+
+top:15px;
+
+font-size:2rem;
+
+cursor:pointer;
+
+}

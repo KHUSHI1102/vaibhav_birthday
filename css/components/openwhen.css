@@ -1,0 +1,137 @@
+.open-when{
+
+    padding:150px 0;
+
+    background:#08111f;
+
+}
+
+.letters-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+
+    gap:30px;
+
+    margin-top:70px;
+
+}
+
+.letter-card{
+
+    background:rgba(255,255,255,.05);
+
+    border:1px solid rgba(255,255,255,.08);
+
+    backdrop-filter:blur(18px);
+
+    border-radius:24px;
+
+    padding:35px 20px;
+
+    text-align:center;
+
+    cursor:pointer;
+
+    transition:.35s;
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:15px;
+
+    align-items:center;
+
+    justify-content:center;
+
+}
+
+.letter-card span{
+
+    font-size:1rem;
+
+    color:#fff;
+
+    font-weight:500;
+
+}
+
+.letter-card:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:0 20px 40px rgba(246,198,103,.25);
+
+}
+
+.letter-popup{
+
+    position:fixed;
+
+    inset:0;
+
+    background:rgba(0,0,0,.75);
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    opacity:0;
+
+    visibility:hidden;
+
+    pointer-events:none;
+
+    transition:.35s;
+
+    z-index:9999;
+
+}
+
+.letter-popup.show{
+
+    opacity:1;
+
+    visibility:visible;
+
+    pointer-events:auto;
+
+}
+
+.letter-popup-card{
+
+    width:min(90vw,600px);
+
+    background:#101827;
+
+    padding:45px;
+
+    border-radius:30px;
+
+    position:relative;
+
+    color:#fff;
+
+    text-align:center;
+
+    box-shadow:0 25px 60px rgba(0,0,0,.4);
+
+}
+
+.close-letter{
+
+    position:absolute;
+
+    right:20px;
+
+    top:15px;
+
+    font-size:2rem;
+
+    cursor:pointer;
+
+}
